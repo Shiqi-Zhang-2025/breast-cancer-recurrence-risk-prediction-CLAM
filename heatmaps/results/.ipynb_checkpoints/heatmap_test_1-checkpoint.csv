@@ -1,0 +1,4 @@
+case_id,slide_id,label,process,status,seg_level,sthresh,mthresh,close,use_otsu,keep_ids,exclude_ids,a_t,a_h,max_n_holes,vis_level,line_thickness,use_padding,contour_fn,bag_size,Pred_0,p_0,Pred_1,p_1,Pred_2,p_2
+529235,529235-6-HE,1,1,tbp,-1,15,11,2,False,none,none,1.0,1.0,2,-1,50,True,four_pt,5904.0,1.0,0.99997437,0.0,2.5649424e-05,2.0,1.2420597e-08
+612196,612196-4-HE,0,1,tbp,-1,15,11,2,False,none,none,1.0,1.0,2,-1,50,True,four_pt,,,,,,,
+637306,637306-1-HE,2,1,tbp,-1,15,11,2,False,none,none,1.0,1.0,2,-1,50,True,four_pt,,,,,,,
